@@ -47,10 +47,12 @@ Kotlářská 2 \| 611 37 Brno
 :::: g-col-6
 <div>
 
-![](images/clipboard-2119257939.png){width="59" height="77"}
+![](images/clipboard-2119257939.png){width="65" height="84"}
 
 **International Association of Vegetation Science\
-**Vice President, Editor of the IAVS Bulletin
+**Vice President
+
+Editor of the IAVS Bulletin
 
 <https://www.iavs.org/>
 
@@ -74,7 +76,7 @@ Editorial board member
 :::: g-col-6
 <div>
 
-![](images/clipboard-2376180373.png){width="160"}
+![](images/clipboard-2376180373.png){width="184"}
 
 Asociate editor
 

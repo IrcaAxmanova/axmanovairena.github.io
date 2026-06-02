@@ -1,9 +1,13 @@
 ---
 title: "Publications"
-format: 
+format:
   html:
     code-fold: false
     code-tools: false
+    bibliography: publications.bib
+nocite: |
+  @*
+csl: year-desc.csl
 ---
 
-## 
+

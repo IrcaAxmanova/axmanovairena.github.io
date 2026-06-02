@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl"
+       version="1.0"
+       class="in-text"
+       default-locale="en-US">
+
+  <info>
+    <title>Author-Year Clean (Descending by Year)</title>
+    <id>http://example.com/styles/year-desc-clean</id>
+    <updated>2026-01-01T00:00:00+00:00</updated>
+  </info>
+
+  <!-- ========================= -->
+  <!-- BIBLIOGRAPHY -->
+  <!-- ========================= -->
+
+  <bibliography hanging-indent="true" entry-spacing="1.5" line-spacing="1.2">
+
+    <!-- SORTING -->
+    <sort>
+      <key variable="issued" sort="descending"/>
+      <key variable="title"/>
+    </sort>
+
+    <layout>
+
+      <!-- AUTHORS -->
+      <names variable="author" suffix=" ">
+        <name form="long" and="text" delimiter=", " name-as-sort-order="all"/>
+      </names>
+
+      <!-- YEAR -->
+      <date variable="issued" prefix="(" suffix="). ">
+        <date-part name="year"/>
+      </date>
+
+      <!-- TITLE -->
+      <text variable="title" suffix=". "/>
+
+      <!-- JOURNAL -->
+      <text variable="container-title" font-style="italic" suffix=", "/>
+
+      <!-- VOLUME + ISSUE -->
+      <group>
+        <text variable="volume"/>
+        <text variable="issue" prefix="(" suffix=")"/>
+      </group>
+
+      <!-- PAGES -->
+      <text variable="page" prefix=", " suffix=". "/>
+
+      <!-- DOI -->
+      <text variable="DOI" prefix="https://doi.org/"/>
+
+    </layout>
+  </bibliography>
+
+  <!-- ========================= -->
+  <!-- CITATIONS -->
+  <!-- ========================= -->
+
+  <citation>
+    <layout prefix="(" suffix=")" delimiter="; ">
+      <names variable="author">
+        <name form="short"/>
+      </names>
+      <date variable="issued" prefix=", ">
+        <date-part name="year"/>
+      </date>
+    </layout>
+  </citation>
+
+</style>
