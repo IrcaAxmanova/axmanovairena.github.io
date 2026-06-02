@@ -1,0 +1,74 @@
+---
+title: "Diversity"
+format: html
+---
+
+## PhD thesis
+
+During my PhD, I focused on factors that affect the diversity of forest herb-layer across different regions and scales (see the main papers below). I tested the relative importance of productivity, soil pH, light availability, moisture, and other environmental factors. To answer my questions, I used my own vegetation records, data from my bioassay experiments and additional data compiled from previously conducted studies.
+
+I undertook a stay at the University of Bremen, in the research group of Prof. Martin Diekmann. I also gained valuable experience with vegetation sampling in the Czech Republic, Yakutia, Crete and Bulgaria. For my PhD thesis, I was awarded a Prize of the Dean of the Faculty of Sciences.
+
+Main papers of the PhD thesis
+
+[Diversity in Europe](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1466-8238.2011.00707.x)
+
+[Comparison of the patterns in boreal zone](https://link.springer.com/article/10.1007/s11258-012-0160-z)
+
+[Bioassay experiment](https://link.springer.com/article/10.1007/s11104-010-0683-9)
+
+[Biomass estimation](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1654-109X.2012.01191.x)
+
+![](images/clipboard-1330518260.png){width="429"}
+
+I was interested in the diversity relationships at different scales and vegetation types.
+
+![](images/clipboard-1319896438.png){width="433"}
+
+And in explained variability of the forest herb-layer diversity by different factors.
+
+Few other studies on this topic from that time
+
+[Diversity in the Czech Republic](https://www.preslia.cz/article/90)
+
+[Diversity of phrygana](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1654-1103.2010.01212.x) Crete: Effect of soil pH on the diversity of phrygana
+
+[Fine-scale diversity of steppe](https://www.sciencedirect.com/science/article/abs/pii/S1146609X1500017X?via%3Dihub) vegetation in Bulgaria
+
+[Nutrient limitation and diversity](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.13084)
+
+[Pleistocene landscape](https://onlinelibrary.wiley.com/doi/full/10.1111/ecog.04940) Yakutia: Finding analogies of the Pleistocene landscapes
+
+![](images/clipboard-2829897708.png){width="380"}
+
+Crete: Effect of soil pH on the diversity of phrygana
+
+## Functional and phylogenetic diversity
+
+Plant characteristics (traits) reflect the adaptations of plants to the environment and their evolutionary history. We suggested decoupled patterns to challenge the expected positive relationship between functional and phylogenetic diversity. In another study, we asked how the environment affects the traits and abundance of plants.
+
+[Effect of the environment on the plant traits](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.13994)
+
+[Distribution of plant families in Europe](https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.13035?saml_referrer)
+
+##### Alien species in the European vegetation
+
+Alien species, especially those invasive, significantly contribute to the current biodiversity crisis. Therefore, studying their traits, distribution and invasion potential is essential. Together with other colleagues, I prepare overviews of alien species in different vegetation types in Europe and their biogeographical patterns (EVA project 116).
+
+Together with Veronika Kalusová, we showed the need for updated alien species lists for individual countries. We prepare a revised and gap-filled database of European alien species, which will become available in our FloraVeg.EU database.
+
+Alien species in grassland vegetation - proportions of invaded plots
+
+[Alien species in European grasslands](https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.12994)
+
+One of the most frequent alien species in Europe: Erigeron annuus, native in North America
+
+[Alien species in the European shrub vegetation](https://www.sci.muni.cz/en/about-us/faculty-staff/78388-irena-axmanova/research)
+
+Example of different assignments of one species in different countries. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.
+
+One of the typical alien invasive species in the Czech Republic, Solidago canadensis.
+
+[Catalogue of alien species in the Czech Republic](https://www.preslia.cz/article/11548)
+
+## 

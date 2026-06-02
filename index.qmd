@@ -1,0 +1,85 @@
+---
+title: "Irena Axmanová"
+
+about: 
+  id: heading
+  # image: images/axmanova.jpg
+  template: solana
+  image-shape: rectangle
+  links: 
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0000-0001-9440-7976
+    - icon: github
+      text: "GitHub"
+      href: https://github.com/axmanovairena
+    - text: "{{< ai researchgate >}} ResearchGate"
+      href: https://www.researchgate.net/profile/Irena-Axmanova 
+    - text: "{{< ai google-scholar >}} Google Scholar"
+      href: https://scholar.google.com/citations?user=suLGrDMAAAAJ&hl=cs
+    - text: "{{< iconify ion:mail >}} axmanova(at)sci.muni.cz"
+      href: mailto:axmanova(at)sci.muni.cz
+---
+
+::: {#heading}
+I am a vegetation ecologist based at the Department of Botany and Zoology at Masaryk University in Brno, Czech Republic. I am interested in plant diversity and its relationship to different environmental factors across various spatial scales and habitats. Recently, I have focused on non-native plants, their characteristics, habitats, and biogeographical patterns. Currently, I work on a revised and updated database of non-native plants of European countries.
+:::
+
+::::::::::: grid
+:::: g-col-6
+<div>
+
+![](images/clipboard-1230651355.png){width="80"}
+
+**Mgr. Irena Axmanová, Ph.D.\
+Assistant professor**
+
+**Masaryk university \| Faculty of Science**\
+Department of Botany and Zoology\
+Kotlářská 2 \| 611 37 Brno
+
+<https://botzool.sci.muni.cz/en>
+
+<https://www.muni.cz/en>\
+
+</div>
+::::
+
+:::: g-col-6
+<div>
+
+![](images/clipboard-2119257939.png){width="59" height="77"}
+
+**International Association of Vegetation Science\
+**Vice President, Editor of the IAVS Bulletin
+
+<https://www.iavs.org/>
+
+<https://www.iavs.org/page/publications_iavs-bulletins>
+
+</div>
+::::
+
+:::: g-col-6
+<div>
+
+![](images/clipboard-3061501964.png){width="262"} ![](images/clipboard-622455046.png){width="81"}
+
+Editorial board member
+
+<https://www.preslia.cz/>
+
+</div>
+::::
+
+:::: g-col-6
+<div>
+
+![](images/clipboard-2376180373.png){width="160"}
+
+Asociate editor
+
+<https://ved.arphahub.com/>
+
+</div>
+::::
+:::::::::::

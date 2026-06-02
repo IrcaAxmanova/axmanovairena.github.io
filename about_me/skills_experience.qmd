@@ -1,0 +1,9 @@
+---
+title: "Skills and experience"
+format: html
+---
+
+::: {layout-ncol="2"}
+
+
+

@@ -1,0 +1,9 @@
+---
+title: "Publications"
+format: 
+  html:
+    code-fold: false
+    code-tools: false
+---
+
+## 

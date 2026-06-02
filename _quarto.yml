@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Irena Axmanová"
+  description: "This is a personal website of Irena Axmanová, vegetation ecologist at the Department of Botany and Zoology, Faculty of Science, Masaryk University, Brno, Czech Republic."
+
+  page-footer:
+    right: "This page is built with [Quarto](https://quarto.org/)."
+
+  sidebar:
+    pinned: true
+    align: center
+    style: "docked"
+    search: true
+    logo: images/axmanova.jpg
+    logo-height: 50px
+    logo-alt: "me"
+    collapse-level: 2
+    contents:
+
+      - section: "About me"
+        href: index.qmd
+        contents:
+          - text: "CV"
+            href: about_me/CV.qmd
+          - text: "Publications"
+            href: about_me/publications.qmd
+          - text: "Skills and experience"
+            href: about_me/skills_experience.qmd
+        
+      - section: "Research topics"
+        contents:
+          - text: "Alien flora"
+            href: projects/aliens.qmd
+          - text: "Diversity"
+            href: projects/diversity.qmd
+          - text: "Databases"
+            href: projects/databases.qmd
+            
+        
+      - section: "Teaching"
+        contents:
+          - text: "Courses"
+            href: teaching/courses.qmd
+          - text: "Students"
+            href: teaching/students.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
