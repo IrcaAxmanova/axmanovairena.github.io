@@ -46,6 +46,12 @@ website:
             href: teaching/courses.qmd
           - text: "Students"
             href: teaching/students.qmd
+            
+      - section: "Public outreach"
+        contents:
+          - text: "Public outreach"
+            href: public_outreach/public_outreach.qmd
+      
 
 format:
   html:
