@@ -60,22 +60,25 @@ about:
         2022 – System of angiosperms; semestral course\
         2023 Maps in R (workshop for students)\
         2023 Selected topics in ecology: Tidy data in R; block lecture\
-        2023 – Data analysis in community ecology; semestral course
+        2023 – Data analysis in community ecology; semestral course 2025 – Data manipulation and visualisation; semestral course
 
     -   Supervision:\
-        3 Bachelor (1 defended),\
-        2 PhD students (1 main supervisor and 1 as a co-supervisor)
+        Bachelor students 5 defended/1 ongoing\
+        Master students 1 defended/ 3 ongoing\
+        PhD students 1 main supervisor + 1 co-supervisor ongoing
 
 **Memberships of scientific societies**
 
-:   -   2008 – Member, Czech Botanical Society (ČBS, https://botanospol.cz/en)
+:   -   2008 – Czech Botanical Society (ČBS, https://botanospol.cz/en)
 
-    -   2008 – Member, European Vegetation Survey (EVS, http://euroveg.org/)
+    -   2008 – European Vegetation Survey (EVS, http://euroveg.org/)
 
-    -   2011 – Member, Czech Society for Ecology (ČSPE, https://www.cspe.cz/en/)
+    -   2011 – Czech Society for Ecology (ČSPE, https://www.cspe.cz/en/)
 
-    -   2021 – Member, International Association for Vegetation Science (IAVS, https://www.iavs.org/)\
+    -   2021 – International Association for Vegetation Science (IAVS, https://www.iavs.org/)\
         Within IAVS, I was elected as a Council member in 2023, and recently also as a Vice President of the IAVS for a four-year period.
+
+    -   2025 – SISV
 
 **Internship**
 
@@ -91,16 +94,22 @@ about:
 
 **Institutional responsibilities**
 
-:   -   2022 – Member of a committee for bachelor state exams (programme Ecology and evolutionary biology), Faculty of Science, Masaryk University, Brno, Czechia.
+:   -   2025 – Member of a committee for master state exams (programme Ecology and evolutionary biology), Faculty of Science, Masaryk University, Brno, Czechia.
 
-    -   2020 – Member of Working group for HR Award, Masaryk University, Brno, Czechia
+    -   2022 – Member of a committee for bachelor state exams (programme Ecology and evolutionary biology), Faculty of Science, Masaryk University, Brno, Czechia.
+
+    -   2020 – Member of the Working group for HR Award, Masaryk University, Brno, Czechia
 
 **Reviewing activities and Editorial board**
 
-:   -   2008 – Department Review Board for student theses, so far 7 bachelor theses and 8 master theses, Faculty of Science, Masaryk University, Brno, Czechia (break during maternity leave)
+:   -   2008 – Department Review Board for student theses, so far 7 bachelor theses and 8 master theses, Faculty of Science, Masaryk University, Brno, Czechia
 
-    -   2012 – Reviewer (for 10 international scientific journals so far), including Global Change Biology, Oikos
+    -   2012 – Reviewer (for more than 15 international scientific journals so far), including Global Change Biology, Oikos
 
     -   2022 – Editorial Review Board, Applied Vegetation Science journal
 
     -   2023 – Editor of the IAVS Bulletin
+
+    -   2024 – Associate editor of Vegetation Ecology and Diversity
+
+    -   2026 – Editorial Board of Preslia

@@ -1,25 +1,19 @@
 ---
 title: "Alien flora"
-
 ---
-Alien species in the European vegetation
 
-Alien species, especially those invasive, significantly contribute to the current biodiversity crisis. Therefore, studying their traits, distribution and invasion potential is essential. Together with other colleagues, I prepare overviews of alien species in different vegetation types in Europe and their biogeographical patterns (EVA project 116).
+Alien species, especially those invasive, significantly contribute to the current biodiversity crisis. Therefore, studying their traits, distribution and invasion potential is essential. I worked on overviews of alien species in different vegetation types in Europe and their biogeographical patterns.
 
-Together with Veronika Kalusová, we showed the need for updated alien species lists for individual countries. We prepare a revised and gap-filled database of European alien species, which will become available in our FloraVeg.EU database.
+[Alien species in European grasslands](https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.12994)
 
-Alien species in grassland vegetation - proportions of invaded plots
+[Alien species in the European shrub vegetation](https://www.sci.muni.cz/en/about-us/faculty-staff/78388-irena-axmanova/research)
 
-Alien species in European grasslands
+Together with Veronika Kalusová, we showed the need for updated alien species lists for individual countries. We are preparing a revised, gap-filled database of European alien species, which will be available in our FloraVeg.EU database. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.
 
-One of the most frequent alien species in Europe: Erigeron annuus, native in North America
+xx
 
-Alien species in the European shrub vegetation
+On a national scale, I participated in the compilation of the Czech list of alien species led by Petr Pyšek: [Catalogue of alien species in the Czech Republic](https://www.preslia.cz/article/11548)
 
-Example of different assignments of one species in different countries. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.
+Not only invasive plants, but also some
 
-One of the typical alien invasive species in the Czech Republic, Solidago canadensis.
-
-Catalogue of alien species in the Czech Republic
-
-
+xx

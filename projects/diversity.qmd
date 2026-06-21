@@ -27,21 +27,21 @@ I was interested in the diversity relationships at different scales and vegetati
 
 And in explained variability of the forest herb-layer diversity by different factors.
 
-Few other studies on this topic from that time
+**Few other studies on this topic from that time**
 
 [Diversity in the Czech Republic](https://www.preslia.cz/article/90)
 
 [Diversity of phrygana](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1654-1103.2010.01212.x) Crete: Effect of soil pH on the diversity of phrygana
+
+![](images/clipboard-2829897708.png){width="380"}
+
+Crete: Effect of soil pH on the diversity of phrygana
 
 [Fine-scale diversity of steppe](https://www.sciencedirect.com/science/article/abs/pii/S1146609X1500017X?via%3Dihub) vegetation in Bulgaria
 
 [Nutrient limitation and diversity](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.13084)
 
 [Pleistocene landscape](https://onlinelibrary.wiley.com/doi/full/10.1111/ecog.04940) Yakutia: Finding analogies of the Pleistocene landscapes
-
-![](images/clipboard-2829897708.png){width="380"}
-
-Crete: Effect of soil pH on the diversity of phrygana
 
 ## Functional and phylogenetic diversity
 
@@ -51,24 +51,4 @@ Plant characteristics (traits) reflect the adaptations of plants to the environm
 
 [Distribution of plant families in Europe](https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.13035?saml_referrer)
 
-##### Alien species in the European vegetation
-
-Alien species, especially those invasive, significantly contribute to the current biodiversity crisis. Therefore, studying their traits, distribution and invasion potential is essential. Together with other colleagues, I prepare overviews of alien species in different vegetation types in Europe and their biogeographical patterns (EVA project 116).
-
-Together with Veronika Kalusová, we showed the need for updated alien species lists for individual countries. We prepare a revised and gap-filled database of European alien species, which will become available in our FloraVeg.EU database.
-
-Alien species in grassland vegetation - proportions of invaded plots
-
-[Alien species in European grasslands](https://onlinelibrary.wiley.com/doi/full/10.1111/jvs.12994)
-
-One of the most frequent alien species in Europe: Erigeron annuus, native in North America
-
-[Alien species in the European shrub vegetation](https://www.sci.muni.cz/en/about-us/faculty-staff/78388-irena-axmanova/research)
-
-Example of different assignments of one species in different countries. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.
-
-One of the typical alien invasive species in the Czech Republic, Solidago canadensis.
-
-[Catalogue of alien species in the Czech Republic](https://www.preslia.cz/article/11548)
-
-## 
+[Decoupling the functional and phylogenetic diversity in grasslands](https://www.preslia.cz/article/11560)
