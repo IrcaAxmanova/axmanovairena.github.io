@@ -3,7 +3,10 @@ title: "Skills and experience"
 format: html
 ---
 
-::: {layout-ncol="2"}
+Work with large vegetation databases, taxonomy, macroscale analyses.
+R, Turboveg, Juice, GIS
+
+Field work experience from several countries and habitats - Czech Republic, Crete, Bulgaria, Russia - Yakutia, Montenegro, Estonia.
 
 
 

@@ -3,11 +3,18 @@ title: "Databases"
 format: html
 ---
 
-Databases
+Part of my work is connected with data compilation. To make these data further available, we are managing several databases.
 
-Our database of European vegetation and flora. 
+[Pladias](https://pladias.cz/) - Czech database of flora and vegetation
 
+[FloraVeg.EU](https://floraveg.eu/) Database of European vegetation and flora, along with plant traits, vegetation and habitat descriptions
 
-FloraVeg
+![](images/clipboard-96981481.png)
 
-CzechVeg
+[CzechVeg](https://czechveg.github.io/) Czech vegetation database, along with data description, data processing tutorial.
+
+![](images/clipboard-2568405741.png)
+
+Data processing tutorial ([link](https://czechveg.github.io/DataProcessingTutorial/data_processing_tutorial.html))
+
+![](images/clipboard-3816902894.png)

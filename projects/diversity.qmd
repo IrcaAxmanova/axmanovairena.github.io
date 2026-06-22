@@ -5,11 +5,15 @@ format: html
 
 ## Current projects on diversity
 
-Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe.
+Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe, such as Montenegro or Estonia.
 
 233 – 2025-01-24 European hotspots of local plant community species richness - led by M. Chytrý [\[PDF\]](https://euroveg.org/requests/EVA-data-request-form-2025-01-24-Chytry.pdf)
 
-![](images/clipboard-3528658755.png)
+::: {layout="[50, 50]"}
+![](images/clipboard-3528658755.png){width="463"}
+
+![](images/clipboard-3268444553.png){width="463"}
+:::
 
 Sampling wooded meadows in Estonia.
 

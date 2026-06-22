@@ -4,7 +4,7 @@
     "href": "projects/databases.html",
     "title": "Databases",
     "section": "",
-    "text": "Databases\nOur database of European vegetation and flora.\nFloraVeg\nCzechVeg",
+    "text": "Part of my work is connected with data compilation. To make these data further available, we are managing several databases.\nPladias - Czech database of flora and vegetation\nFloraVeg.EU Database of European vegetation and flora, along with plant traits, vegetation and habitat descriptions\n\nCzechVeg Czech vegetation database, along with data description, data processing tutorial.\n\nData processing tutorial (link)",
     "crumbs": [
       "Research topics",
       "Databases"
@@ -43,11 +43,22 @@
     ]
   },
   {
+    "objectID": "about_me/skills_experience.html",
+    "href": "about_me/skills_experience.html",
+    "title": "Skills and experience",
+    "section": "",
+    "text": "Work with large vegetation databases, taxonomy, macroscale analyses. R, Turboveg, Juice, GIS\nField work experience from several countries and habitats - Czech Republic, Crete, Bulgaria, Russia - Yakutia, Montenegro, Estonia.",
+    "crumbs": [
+      "About me",
+      "Skills and experience"
+    ]
+  },
+  {
     "objectID": "projects/aliens.html",
     "href": "projects/aliens.html",
     "title": "Alien flora",
     "section": "",
-    "text": "Alien species, especially those invasive, significantly contribute to the current biodiversity crisis. Therefore, studying their traits, distribution and invasion potential is essential. I worked on overviews of alien species in different vegetation types in Europe and their biogeographical patterns.\nAlien species in European grasslands\nAlien species in the European shrub vegetation\nTogether with Veronika Kalusová, we showed the need for updated alien species lists for individual countries.\nxx\nWe are preparing a revised, gap-filled database of European alien species, EuDAP, which will be available in our FloraVeg.EU database. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.\nOn a national scale, I participated in the compilation of the Czech list of alien species led by Petr Pyšek: Catalogue of alien species in the Czech Republic\nNot only invasive plants, but also some native species can be supported by the current environmental changes, we call them expansive. See our list of expansive species in the Czech Republic, focusing on regional and habitat differences.",
+    "text": "Alien species, especially those invasive, significantly contribute to the current biodiversity crisis. Therefore, studying their traits, distribution and invasion potential is essential. I worked on overviews of alien species in different vegetation types in Europe and their biogeographical patterns.\nAlien species in European grasslands\nAlien species in the European shrub vegetation\nTogether with Veronika Kalusová, we compiled recent checklists of alien plants and showed the need for updated alien species lists for individual countries, due to inconsistencies and gaps.\n\n\n\n\n\nWe are preparing a revised, gap-filled database of European alien species, EuDAP, which will be available in our FloraVeg.EU database. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.\n\n\n\n\n\nOn a national scale, I participated in the compilation of the Czech list of alien species led by Petr Pyšek: Catalogue of alien species in the Czech Republic\nNot only invasive plants, but also some native species can be supported by the current environmental changes, we call them expansive. See our list of expansive species in the Czech Republic, focusing on regional and habitat differences.",
     "crumbs": [
       "Research topics",
       "Alien flora"
@@ -58,7 +69,7 @@
     "href": "projects/diversity.html",
     "title": "Diversity",
     "section": "",
-    "text": "Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe.\n233 – 2025-01-24 European hotspots of local plant community species richness - led by M. Chytrý [PDF]\n\nSampling wooded meadows in Estonia.",
+    "text": "Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe, such as Montenegro or Estonia.\n233 – 2025-01-24 European hotspots of local plant community species richness - led by M. Chytrý [PDF]\n\n\n\n\n\n\n\n\n\n\nSampling wooded meadows in Estonia.",
     "crumbs": [
       "Research topics",
       "Diversity"
@@ -69,7 +80,7 @@
     "href": "projects/diversity.html#current-projects-on-diversity",
     "title": "Diversity",
     "section": "",
-    "text": "Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe.\n233 – 2025-01-24 European hotspots of local plant community species richness - led by M. Chytrý [PDF]\n\nSampling wooded meadows in Estonia.",
+    "text": "Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe, such as Montenegro or Estonia.\n233 – 2025-01-24 European hotspots of local plant community species richness - led by M. Chytrý [PDF]\n\n\n\n\n\n\n\n\n\n\nSampling wooded meadows in Estonia.",
     "crumbs": [
       "Research topics",
       "Diversity"
