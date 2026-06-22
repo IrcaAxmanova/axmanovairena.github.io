@@ -8,12 +8,14 @@ Alien species, especially those invasive, significantly contribute to the curren
 
 [Alien species in the European shrub vegetation](https://www.sci.muni.cz/en/about-us/faculty-staff/78388-irena-axmanova/research)
 
-Together with Veronika Kalusová, we showed the need for updated alien species lists for individual countries. We are preparing a revised, gap-filled database of European alien species, which will be available in our FloraVeg.EU database. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.
+Together with Veronika Kalusová, we showed the need for updated alien species lists for individual countries.
 
-xx
+![](images/clipboard-2536244288.png){width="381"}xx
+
+We are preparing a revised, gap-filled database of European alien species, **EuDAP**, which will be available in our FloraVeg.EU database. We use all available sources, compare and revise them critically, and decide on the final residence and invasion status of the species in individual European regions.
 
 On a national scale, I participated in the compilation of the Czech list of alien species led by Petr Pyšek: [Catalogue of alien species in the Czech Republic](https://www.preslia.cz/article/11548)
 
-Not only invasive plants, but also some
+Not only invasive plants, but also some native species can be supported by the current environmental changes, we call them expansive. See our [list of expansive species](https://www.preslia.cz/article/11572) in the Czech Republic, focusing on regional and habitat differences.
 
-xx
+![](images/clipboard-2564887968.png)

@@ -3,6 +3,16 @@ title: "Diversity"
 format: html
 ---
 
+## Current projects on diversity
+
+Where are the European hotspots of alpha diversity in different habitats and at different scales? Which factors are behind? We try to answer these and other questions based on a large EVA dataset and newly added vegetation data sampled in various regions of Europe.
+
+233 – 2025-01-24 European hotspots of local plant community species richness - led by M. Chytrý [\[PDF\]](https://euroveg.org/requests/EVA-data-request-form-2025-01-24-Chytry.pdf)
+
+![](images/clipboard-3528658755.png)
+
+Sampling wooded meadows in Estonia.
+
 ## PhD thesis
 
 During my PhD, I focused on factors that affect the diversity of forest herb-layer across different regions and scales (see the main papers below). I tested the relative importance of productivity, soil pH, light availability, moisture, and other environmental factors. To answer my questions, I used my own vegetation records, data from my bioassay experiments and additional data compiled from previously conducted studies.
